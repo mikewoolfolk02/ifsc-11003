@@ -1,10 +1,5 @@
 
-/* =================================
-   49ERS FAN PAGE
-   Michael Woolfolk
-================================= */
 
-/* Color Variables */
 :root {
     --niners-red: #AA0000;
     --dark-red: #750000;
@@ -15,7 +10,7 @@
     --muted-text: #bbbbbb;
 }
 
-/* General Styling */
+
 * {
     box-sizing: border-box;
 }
@@ -33,7 +28,7 @@ body {
     line-height: 1.7;
 }
 
-/* Links */
+
 a {
     color: var(--niners-gold);
     text-decoration: none;
@@ -44,7 +39,7 @@ a:hover {
     color: white;
 }
 
-/* Header */
+
 header.primary {
     background: linear-gradient(135deg, #750000, #AA0000);
     text-align: center;
@@ -71,7 +66,7 @@ header.primary h1 a {
     margin-top: 5px;
 }
 
-/* Navigation */
+
 nav.primary {
     margin-top: 25px;
 }
@@ -101,7 +96,7 @@ nav.primary li a:hover {
     color: #151515;
 }
 
-/* Main Content */
+
 .container {
     width: 90%;
     max-width: 1150px;
@@ -112,7 +107,7 @@ main {
     background-color: var(--dark-bg);
 }
 
-/* Sections */
+
 section {
     margin-bottom: 45px;
 }
@@ -137,7 +132,7 @@ p {
     font-size: 1rem;
 }
 
-/* Images */
+
 figure {
     margin: 20px 0;
 }
@@ -159,7 +154,7 @@ figcaption {
     font-style: italic;
 }
 
-/* Featured Articles */
+
 #blog {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -207,7 +202,7 @@ figcaption {
     font-weight: bold;
 }
 
-/* Tables */
+
 table {
     width: 100%;
     border-collapse: collapse;
@@ -238,7 +233,7 @@ tbody tr:nth-child(even) {
     background-color: #303030;
 }
 
-/* Sidebar */
+
 aside {
     background-color: #1c1c1c;
     border-top: 3px solid var(--niners-red);
@@ -261,7 +256,6 @@ aside {
     padding-left: 20px;
 }
 
-/* Footer */
 footer.primary {
     background-color: #090909;
     color: var(--muted-text);
@@ -274,7 +268,6 @@ footer.primary p {
     margin: 5px;
 }
 
-/* Skip Link Accessibility */
 .visually-hidden {
     position: absolute;
     width: 1px;
@@ -296,7 +289,6 @@ footer.primary p {
     overflow: visible;
 }
 
-/* Mobile Responsiveness */
 @media screen and (max-width: 700px) {
 
     header.primary h1 {
@@ -340,4 +332,18 @@ footer.primary p {
     td {
         padding: 9px;
     }
+}
+
+.two-column-list {
+  columns: 2;
+  width:fit-content;
+  column-gap: 40px; 
+.two-column-list li {
+  break-inside: avoid;
+}
+}
+.three-list {
+  display: flex;
+  gap: 50px;
+  align-items: flex-start; 
 }
