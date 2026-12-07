@@ -41,11 +41,14 @@ a:hover {
 
 
 header.primary {
-    background: linear-gradient(135deg, #750000, #AA0000);
+    background-color: #aa0000;
+    background-image: url("https://www.transparenttextures.com/patterns/black-felt.png");
+    background-repeat: repeat, no-repeat;
     text-align: center;
     padding: 35px 20px 20px;
     border-bottom: 5px solid var(--niners-gold);
 }
+
 
 header.primary h1 {
     margin: 0;
@@ -129,6 +132,10 @@ section h3 {
 
 p {
     color: var(--muted-text);
+    font-size: 1rem;
+}
+p#history {
+    color: var(--text-color);
     font-size: 1rem;
 }
 
