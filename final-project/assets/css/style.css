@@ -183,16 +183,16 @@ figcaption {
 .post:hover {
     transform: translateY(-6px);
     border-color: var(--niners-gold);
-}
+} 
 
-.post figure {
+ .post figure {
     margin: 0 0 15px;
 }
 
 .post figure img {
     height: 190px;
     object-fit: cover;
-}
+} 
 
 .post h3 a {
     color: var(--niners-gold);
@@ -355,4 +355,26 @@ footer.primary p {
   display: flex;
   gap: 50px;
   align-items: flex-start; 
+}
+
+.fade-carousel {
+    position: relative;
+    width: 100%;
+    height: 190px;
+    overflow: hidden;
+}
+
+.fade-carousel img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.fade-carousel img.active {
+    opacity: 1;
 }
