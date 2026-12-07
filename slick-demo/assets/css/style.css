@@ -1,0 +1,23 @@
+body{
+    background-color:darkgray;
+}
+
+img{
+    max-width:100%;
+}
+
+.container{
+    margin:40px auto;
+    width:70vw;
+    /* Set Max Content Width */
+    max-width:700px;
+}
+
+/* Customize Previous/Next/Dots/Autoplay */
+
+.slick-autoplay-toggle-button,
+
+  color: white;
+
+
+/* Customize Previous/Next/Dots/Autoplay - Active State */
