@@ -1,12 +1,16 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const slides = document.querySelectorAll('.fade-carousel img');
-    let current = 0;
+    const carousels = document.querySelectorAll('.fade-carousel');
 
-    if (slides.length > 1) {
-        setInterval(() => {
-            slides[current].classList.remove('active');
-            current = (current + 1) % slides.length;
-            slides[current].classList.add('active');
-        }, 3000);
-    }
+    carousels.forEach((carousel) => {
+        const slides = carousel.querySelectorAll('img');
+        let current = 0;
+
+        if (slides.length > 1) {
+            setInterval(() => {
+                slides[current].classList.remove('active');
+                current = (current + 1) % slides.length;
+                slides[current].classList.add('active');
+            }, 3000);
+        }
+    });
 });
