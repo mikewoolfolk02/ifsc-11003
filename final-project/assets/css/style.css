@@ -344,10 +344,12 @@ footer.primary p {
 .two-column-list {
   columns: 2;
   width:fit-content;
-  column-gap: 40px; 
+  column-gap: 40px;
+
 .two-column-list li {
   break-inside: avoid;
 }
+
 }
 .three-list {
   display: flex;
