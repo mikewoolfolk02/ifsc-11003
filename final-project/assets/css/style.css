@@ -1,8 +1,5 @@
-
-
 :root {
     --niners-red: #AA0000;
-    --dark-red: #750000;
     --niners-gold: #B3995D;
     --dark-bg: #151515;
     --card-bg: #222222;
@@ -13,10 +10,6 @@
 
 * {
     box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
 }
 
 body {
@@ -41,7 +34,7 @@ a:hover {
 
 
 header.primary {
-    background-color: #aa0000;
+    background-color: #AA0000;
     background-image: url("https://www.transparenttextures.com/patterns/black-felt.png");
     background-repeat: repeat, no-repeat;
     text-align: center;
